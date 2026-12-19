@@ -32,6 +32,8 @@ class FileOffersController
             ->whereNot('file_name', 'ILIKE', '%.MD.%')
             ->whereNot('file_name', 'ILIKE', '%.CAMv2Rip.%')
             ->whereNot('file_name', 'ILIKE', '%.TELESYNC.%')
+            ->whereNot('file_name', 'ILIKE', '%.CAM.%')
+            ->whereNot('file_name', 'ILIKE', '%.MIC.%')
             // bad tv shows
             ->whereNot('file_name', 'ILIKE', '%Die.Strassen.von.San.Francisco.%')
             ->whereNot('file_name', 'ILIKE', '%Kitchen.Impossible.%')
